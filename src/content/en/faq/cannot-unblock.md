@@ -12,4 +12,6 @@ How you remove a block depends on the kind of block and on the options you chose
 
 While a block is active, you cannot delete or edit that block or limit, or the list it uses. Please do so outside the block's hours, or while it is paused.
 
+A rule with "Prevent deleting this rule" turned on cannot be deleted even outside its block hours, and the list it uses cannot be edited or deleted. Turn it off in "Advanced settings" in the app's "Settings", and the rule can be deleted again.
+
 If a block you did not intend is active, or a block will not come off even though the steps above should remove it, see "[A block does not work, or will not come off](#block-not-working)".
