@@ -36,7 +36,7 @@ interface Strings {
   // 言語の切り替えリンク。切り替え先の言語の名前を、その言語で書く。
   switchTo: string;
   // ページの題（とハブのカードの題）の上に小さく添える英字ラベル。日本語のページにだけ書く
-  // （英語のページでは題と同じ語の繰り返しになる。ヘッダーにも UnplaQuest と出ている）。
+  // （英語のページでは題と同じ語の繰り返しになる。ヘッダーにも Mewte と出ている）。
   eyebrow?: Record<'terms' | 'privacy' | 'commerce' | 'faq' | 'support', string>;
   legal: {
     label: Record<Kind, string>;
@@ -86,7 +86,7 @@ interface Strings {
 
 export const UI: Record<Locale, Strings> = {
   ja: {
-    siteTitle: 'UnplaQuest 法務情報',
+    siteTitle: 'Mewte 法務情報',
     skipLink: '本文へ移動',
     menu: 'メニュー',
     navLabel: '法務情報',
@@ -119,7 +119,7 @@ export const UI: Record<Locale, Strings> = {
       history: '改定履歴',
     },
     hub: {
-      lead: 'アンプラクエスト（UnplaQuest）をご利用いただくうえでの約束ごとと、情報の取り扱いについてまとめています。',
+      lead: 'Mewte をご利用いただくうえでの約束ごとと、情報の取り扱いについてまとめています。',
       metaSeparator: '・',
       updated: (date) => `最終更新日 ${formatDate(date, 'ja')}`,
       faqMeta: 'ブロックが外せない・効かないときの対処など',
@@ -128,7 +128,7 @@ export const UI: Record<Locale, Strings> = {
     faq: {
       title: 'よくある質問',
       lead: {
-        before: 'アンプラクエスト（UnplaQuest）でよくいただくご質問をまとめています。解決しない場合は',
+        before: 'Mewte でよくいただくご質問をまとめています。解決しない場合は',
         link: 'サポート',
         after: 'までご連絡ください。',
       },
@@ -142,7 +142,7 @@ export const UI: Record<Locale, Strings> = {
     },
     support: {
       title: 'サポート',
-      lead: 'アンプラクエスト（UnplaQuest）に関するご質問・不具合のご連絡は、メールで受け付けています。',
+      lead: 'Mewte に関するご質問・不具合のご連絡は、メールで受け付けています。',
       faqMeta: 'ブロックが外せない・効かないときの対処など。お問い合わせの前にご覧ください。',
       contactHeading: 'お問い合わせ先',
       tips: [
@@ -153,7 +153,7 @@ export const UI: Record<Locale, Strings> = {
     },
   },
   en: {
-    siteTitle: 'UnplaQuest Legal',
+    siteTitle: 'Mewte Legal',
     skipLink: 'Skip to content',
     menu: 'Menu',
     navLabel: 'Legal information',
@@ -189,7 +189,7 @@ export const UI: Record<Locale, Strings> = {
       japaneseOnlyVersions: { lead: 'Available in Japanese only: ', separator: ', ' },
     },
     hub: {
-      lead: 'The terms that apply when you use UnplaQuest, and how your information is handled.',
+      lead: 'The terms that apply when you use Mewte, and how your information is handled.',
       metaSeparator: ' · ',
       updated: (date) => `Last updated ${formatDate(date, 'en')}`,
       faqMeta: 'What to do when a block cannot be lifted or does not work, and more',
@@ -198,7 +198,7 @@ export const UI: Record<Locale, Strings> = {
     faq: {
       title: 'Frequently Asked Questions',
       lead: {
-        before: 'Answers to common questions about UnplaQuest. If these do not solve your problem, please contact ',
+        before: 'Answers to common questions about Mewte. If these do not solve your problem, please contact ',
         link: 'Support',
         after: '.',
       },
@@ -212,7 +212,7 @@ export const UI: Record<Locale, Strings> = {
     },
     support: {
       title: 'Support',
-      lead: 'For questions about UnplaQuest or to report a problem, please contact us by email.',
+      lead: 'For questions about Mewte or to report a problem, please contact us by email.',
       faqMeta:
         'What to do when a block cannot be lifted or does not work, and more. Please take a look before contacting us.',
       contactHeading: 'Contact',
