@@ -10,7 +10,7 @@ An emergency unblock is a way out for the moments you really need one. It loosen
 - Once you use them up, you cannot emergency unblock until one comes back. Support cannot unblock it for you either.
 - You can check how many you have left, and when the next one comes back, under "Emergency unblock" in the app's "Settings".
 
-What it does depends on the kind of block. Use it from "Active blocks" in the "Blocks" tab, or with "Emergency unblock" on the screen shown while a block is active.
+What it does depends on the kind of block. For every kind, use "Emergency unblock" under "Active blocks" in the "Blocks" tab.
 
 - **A Block now session started with "Lock" on**: Ends the block.
 - **A schedule with "Allow pausing the block" off**: Unblocks for 60 minutes.
