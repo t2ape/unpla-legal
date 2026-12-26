@@ -1,7 +1,7 @@
 ---
 question: 「アダルトサイトを開けないようにする」とは何ですか
 category: feature
-order: 1
+order: 5
 status: published
 ---
 

@@ -8,7 +8,7 @@ import { localePath, PATHS } from '../utils';
 interface Props {
   // ページの言語。<html lang>・ナビ・フッタなど枠の文言をこれで切り替える。
   locale?: Locale;
-  // <title> の「| UnplaQuest」より前。トップは省略する。
+  // <title> の「| Mewte」より前。トップは省略する。
   pageTitle?: string;
   // canonical のパス。
   path: string;
@@ -20,7 +20,7 @@ interface Props {
 
 const { locale = DEFAULT_LOCALE, pageTitle, path, alternatePath, description } = Astro.props;
 const t = UI[locale];
-const title = pageTitle ? `${pageTitle} | UnplaQuest` : t.siteTitle;
+const title = pageTitle ? `${pageTitle} | Mewte` : t.siteTitle;
 
 // 特商法の表示は日本向けなので日本語のナビにだけ出す（下書きの間は出さない）。
 const commerce = await getCommerce(locale);
@@ -75,7 +75,7 @@ const year = new Date().getFullYear();
     <header class="site-header">
       <div class="site-header-inner">
         <a class="brand" href={localePath(locale, PATHS.home)}>
-          <span class="brand-name">UnplaQuest</span>
+          <span class="brand-name">Mewte</span>
           <span class="brand-sub">Legal</span>
         </a>
         <button
@@ -112,7 +112,7 @@ const year = new Date().getFullYear();
 
     <footer class="site-footer">
       <div class="site-footer-inner">
-        <p>&copy; {year} UnplaQuest</p>
+        <p>&copy; {year} Mewte</p>
       </div>
     </footer>
   </body>
