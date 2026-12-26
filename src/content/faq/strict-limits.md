@@ -1,7 +1,7 @@
 ---
 question: 厳しくしても、ブロックを外せてしまうことはありますか
 category: strict
-order: 2
+order: 3
 status: published
 ---
 
