@@ -22,7 +22,7 @@ export function formatDate(date: Date, locale: Locale = DEFAULT_LOCALE): string 
 // よくある質問の分類と、その並び順（見出しは UI[locale].faq.categories）。
 // 分類の一覧はここだけに書く（src/content.config.ts の schema もここから作る）。
 // 分類を足すと、各言語の見出しを書くまで型エラーになる。
-export const FAQ_CATEGORY_ORDER = ['trouble', 'strict', 'feature', 'account'] as const;
+export const FAQ_CATEGORY_ORDER = ['trouble', 'feature', 'strict', 'plan', 'account'] as const;
 export type FaqCategory = (typeof FAQ_CATEGORY_ORDER)[number];
 
 interface Strings {
@@ -137,6 +137,7 @@ export const UI: Record<Locale, Strings> = {
         trouble: '困ったとき',
         strict: 'もっと厳しく使いたい',
         feature: '機能について',
+        plan: 'プラン・お支払い',
         account: 'アカウント・端末',
       },
     },
@@ -207,6 +208,7 @@ export const UI: Record<Locale, Strings> = {
         trouble: 'Troubleshooting',
         strict: 'Making blocks stricter',
         feature: 'Features',
+        plan: 'Plans and payment',
         account: 'Account and devices',
       },
     },

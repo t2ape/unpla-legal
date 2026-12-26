@@ -1,7 +1,7 @@
 ---
 question: 複数の端末で使えますか
 category: account
-order: 1
+order: 2
 status: published
 ---
 

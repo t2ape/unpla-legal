@@ -16,6 +16,7 @@ Because of how iOS works, the original social apps cannot be changed. If you sti
 Please note the following.
 
 - Because of how each social network works, some posting and camera features may not work. Use the original app when you need them.
+- You can generally still view social networks inside Mewte while a block from the "Blocks" tab is active. To cut that time down, use "Limit by time" in the "Shorts" tab.
 - You will not get push notifications.
 - Time you spend inside Mewte does not count toward the usage time of your "Apps to cut back".
 - Ads shown by the social network are not removed.
