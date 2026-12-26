@@ -15,7 +15,7 @@ Even for a block that cannot be unblocked or reset, you have emergency unblocks 
 
 While a block is active, you cannot delete its rule. Delete it outside the block's hours, or while it is paused.
 
-An app list cannot be edited or deleted while a block that uses it is active, or on any day when a limit that uses it applies. To change a list used by a limit that applies every day, delete that limit first.
+An app list cannot be edited or deleted during the hours of a block that uses it (even while the block is paused), or on any day when a limit that uses it applies. To change a list used by a limit that applies every day, delete that limit first.
 
 A rule with "Prevent deleting this rule" turned on cannot be deleted even outside its block hours, and the list it uses cannot be edited or deleted. Turn it off in "Advanced settings" in the app's "Settings", and the rule can be deleted again.
 
