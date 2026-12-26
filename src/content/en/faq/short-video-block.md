@@ -17,7 +17,7 @@ Because of how iOS works, the original social apps cannot be changed. If you sti
 
 Please note the following.
 
-- Because of how each social network works, some posting and camera features may not work. Use the original app when you need them.
+- Because of how each social network works, some features (such as posting, recording, or following) may not work. Use the original app when you need them.
 - When a social network changes, its pages may look broken or short videos may still appear. For details, see "[A social network does not open, or short videos still appear](#sns-not-working)".
 - You can generally still view social networks inside Mewte while a block from the "Blocks" tab is active. To cut that time down, use "Limit by time" in the "Shorts" tab.
 - You will not get push notifications.

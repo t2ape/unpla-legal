@@ -3,4 +3,4 @@ question: Can I use it on more than one device?
 status: published
 ---
 
-One account cannot be used on more than one device at the same time. Block settings are saved on each device, so please use a separate account for each device.
+Mewte is designed for one account on one iPhone. Using more than one device or more than one account is not supported. Your records, rules, or Pro plan may not work correctly.
