@@ -9,4 +9,4 @@ On the free plan, there is a limit on how many rules and app lists you can creat
 
 If your Pro plan ends and you return to the free plan, rules over the limit stop. Stopped rules are not deleted. If you get Pro again, you can resume them from each rule's detail screen.
 
-If a Pro plan is required for you, all your rules stop when it ends, and you cannot use the app until you get Pro again. Your adventure progress is saved.
+If a Pro plan is required for you, all your rules stop when it ends, and you cannot use Mewte until you get Pro again. Your adventure progress is saved.
