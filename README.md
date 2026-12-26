@@ -85,7 +85,7 @@ title: Privacy Policy
 ```yaml
 ---
 question: ブロックを外せなくて困っています # 質問文
-category: trouble # trouble | strict | feature | account（分類の一覧・見出し・並び順は src/i18n.ts の FAQ_CATEGORY_ORDER と UI）
+category: trouble # trouble | feature | strict | plan | account（分類の一覧・見出し・並び順は src/i18n.ts の FAQ_CATEGORY_ORDER と UI）
 order: 1          # 分類内の並び順（小さいほど上）
 status: published # published | draft（draft は `npm run dev` でだけ出る）
 ---
@@ -165,6 +165,7 @@ PR では `.github/workflows/ci.yml` が `npm run check` と `npm run build` を
     | 新しく同意する人だけ新しい版にする | N に上げる | そのまま | 誤字の修正、利用者に不利にならない追記など（既存ユーザーへの周知は必要に応じてアプリのお知らせ `app_notices` で出す） |
     | 全員に取り直す | N に上げる | N に上げる | 取り扱う情報や提供先が増えるなど、同意を取り直すべき変更 |
 
+    - **規約の事前周知ができないときは「全員に取り直す」を選ぶ。** 同意を得て変える（規約 第17条3項）なら、効力発生日より前の周知は要らない。同意を取り直さずに変えられるのは、利用者の利益になる変更（同条1項1号。周知は公開と同時でよい）と、事前に周知した合理的な変更（同項2号）だけ。迷ったら取り直す。
     - **「新しく同意する人だけ」は 1.0.10 以降のアプリでしか効かない。** それより前のアプリは `minimum_version` を読まず「最新の版と違えば再同意」で判定するので、`current_version` だけ上げると古いアプリの既存ユーザーには再同意が出る。古いアプリが残っているうちは、2 つを同じ値に上げる（＝全員に取り直す）か、強制アップデート（`app_release_gate`）で古いアプリを締め出してから使う。
     - 版は 1 からの整数で、`minimum_version` は `current_version` を超えられない（DB の CHECK 制約）。版を下げるときは `minimum_version` も一緒に下げる。
     - 同意の履歴は `legal_consents` に、誰が・どの版に・いつ・どの言語で同意したかが残る（上書きしない）。
