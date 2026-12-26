@@ -9,6 +9,7 @@ How you remove a block depends on the kind of block and on the options you chose
 - **Block on a schedule**: If you turned on "Allow pausing the block" when you created it, you can pause it from "Active blocks". If it is off, the block cannot be removed until its end time.
 - **Limit by time**: If you turned on "Allow resetting the limit" when you created it, you can reset it after you reach the limit. If it is off, it resets automatically at midnight.
 - **Limit by opens**: If you have opens left, you can pause the block from "Active blocks", using one open each time. If you turned on "Allow resetting the limit" when you created it, you can also reset it after you reach the limit. If it is off, it resets automatically at midnight.
+- **"Limit by time" for a social network in the "Shorts" tab**: If you turned on "Allow resetting the limit" when you created it, you can reset it on the limit's detail screen after you use up the time. If it is off, it resets automatically at midnight.
 
 Even for a block that cannot be unblocked or reset, you have emergency unblocks for the moments you really need one, up to 2 times every 7 days. For details, see "[What is an emergency unblock?](#emergency-unblock)".
 
