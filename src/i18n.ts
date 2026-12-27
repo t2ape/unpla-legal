@@ -193,7 +193,7 @@ export const UI: Record<Locale, Strings> = {
       lead: 'The terms that apply when you use Mewte, and how your information is handled.',
       metaSeparator: ' · ',
       updated: (date) => `Last updated ${formatDate(date, 'en')}`,
-      faqMeta: 'What to do when a block cannot be lifted or does not work, and more',
+      faqMeta: 'What to do when a block cannot be removed or does not work, and more',
       supportMeta: 'Questions and problem reports',
     },
     faq: {
@@ -216,7 +216,7 @@ export const UI: Record<Locale, Strings> = {
       title: 'Support',
       lead: 'For questions about Mewte or to report a problem, please contact us by email.',
       faqMeta:
-        'What to do when a block cannot be lifted or does not work, and more. Please take a look before contacting us.',
+        'What to do when a block cannot be removed or does not work, and more. Please take a look before contacting us.',
       contactHeading: 'Contact',
       tips: [
         'We respond to inquiries in the order we receive them. It may take some time before you hear back.',
