@@ -13,7 +13,7 @@ Here is how to use it.
 
 You can add up to 5 accounts for each social network and switch between them.
 
-Because of how iOS works, the original social apps cannot be changed. If you still spend too long in them, combine this with a rule such as "Limit by opens" in the "Blocks" tab.
+Because of how iOS works, the original social apps cannot be changed. If you still spend too long in them, you can limit the original apps too when you add a social network. You can then open them from the "Blocks" tab, only as many times as you chose. To limit them later, use "Limit by opens" in the "Blocks" tab.
 
 Please note the following.
 
