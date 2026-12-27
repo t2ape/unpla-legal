@@ -1,5 +1,5 @@
 ---
-question: Can I use it on more than one device?
+question: Can I use Mewte on more than one device?
 status: published
 ---
 

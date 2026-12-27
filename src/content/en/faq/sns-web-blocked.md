@@ -1,5 +1,5 @@
 ---
-question: I can no longer open a social network in Safari
+question: I can no longer open a social network in Safari or other browsers
 status: published
 ---
 
