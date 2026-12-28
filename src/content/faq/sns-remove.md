@@ -1,5 +1,5 @@
 ---
-question: 追加した SNS を Mewte から削除できません
+question: 追加した SNS を Mewtex から削除できません
 category: trouble
 order: 5
 status: published
