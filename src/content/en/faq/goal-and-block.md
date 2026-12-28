@@ -7,4 +7,4 @@ status: published
 
 To stop an app from opening, use "Block now", a schedule, "Limit by time", or "Limit by opens" in the "Blocks" tab. You can use the same app in both.
 
-Time you spend on social networks inside Mewte does not count toward the usage time of your "Apps to cut back".
+Time you spend on social networks inside Mewtex does not count toward the usage time of your "Apps to cut back".
