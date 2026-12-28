@@ -1,6 +1,6 @@
 ---
 title: 特定商取引法に基づく表示
-updatedDate: 2026-12-28
+updatedDate: 2026-12-29
 status: published
 ---
 
